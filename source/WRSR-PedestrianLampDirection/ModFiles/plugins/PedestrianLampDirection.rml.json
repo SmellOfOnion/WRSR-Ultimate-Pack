@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "ultimate-universe.pedestrianlampdirection",
+  "name": "Pedestrian Lamp Direction",
+  "version": "1.0.1",
+  "author": "Ultimate Universe",
+  "description": "Changes which side lamps appear on existing illuminated pedestrian pathways.",
+  "dll": "PedestrianLampDirection.dll",
+  "loaderApi": {
+    "min": 1,
+    "max": 1
+  },
+  "supportedGameVersions": [
+    "1.2.0.9"
+  ],
+  "requiredSymbols": [],
+  "optionalSymbols": [],
+  "hookIntents": [
+    {
+      "symbol": "wrsr.gui.tool_resources_init",
+      "interaction": "append Change Lamp Direction pedestrian tool",
+      "phase": "start",
+      "temperature": "cold"
+    },
+    {
+      "symbol": "wrsr.construction.tool_frame",
+      "interaction": "on a fresh click, query the nearest pedestrian segment and reverse eligible lit paths directly",
+      "phase": "runtime",
+      "temperature": "warm"
+    },
+    {
+      "symbol": "C3DDLL64.dll!?GetString@C3D_LANGUAGE@@QEAAPEA_WH@Z",
+      "interaction": "provide Change Lamp Direction tooltip text for private descriptor id",
+      "phase": "start",
+      "temperature": "cold"
+    }
+  ],
+  "dependencies": [],
+  "conflicts": [],
+  "loadBefore": [],
+  "loadAfter": [
+    "tesmio.roadlampdirection",
+    "ultimate-universe.roadlampdirection",
+    "ultimate-universe.road-lamp-direction",
+    "ultimate-universe.factory-connections-enhanced"
+  ],
+  "defaultPriority": 1050,
+  "enabledByDefault": true
+}

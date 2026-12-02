@@ -1,0 +1,12 @@
+$SUBMATERIAL road1
+
+$TEXTURE_MTL 0 temporary_railroad_podvaly_blueprint.dds
+$TEXTURE 1 paths/blankspecular.dds
+$TEXTURE 2 paths/blankbump.dds
+
+$DIFFUSECOLOR 1 1 1 1
+$SPECULARCOLOR 1 1 1 1
+$AMBIENTCOLOR 1 1 1 1
+$SPECULARPOWER 25
+
+$END

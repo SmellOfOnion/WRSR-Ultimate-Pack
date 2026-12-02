@@ -1,0 +1,5 @@
+LIBRARY "CablewayCustomsHouse"
+EXPORTS
+    TsmPluginApiVersion
+    TsmPluginInit
+    TsmPluginStart

@@ -1,0 +1,36 @@
+Cableway Customs Houses v1.0.0
+Build verification date: 2026-08-15
+
+Toolchain
+---------
+LLVM-MinGW 20260616 (UCRT, Ubuntu x86-64 host)
+Clang 22.1.8
+Python 3
+
+Source build
+------------
+Command:
+  LLVM_MINGW=/path/to/llvm-mingw source/build.sh
+
+Result:
+  CablewayCustomsHouse.dll
+  SHA-256 b98e96c0e0cddee6cd971f08dc34b9f1ac5afc4c95f6ec769d21864130402445
+
+Checks passed:
+  - C++17 release compilation with -Wall -Wextra -Werror
+  - PE32+ / AMD64 DLL
+  - TsmPluginApiVersion, TsmPluginInit and TsmPluginStart exports
+  - ASLR, high-entropy VA and NX compatibility
+  - relocation and x64 unwind data
+  - nonzero PE checksum
+  - zero debug and CLR directories
+  - no writable/executable section
+  - v1.0.0 version resources
+
+Published runtime
+-----------------
+The in-game-validated runtime is mod/plugins/CablewayCustomsHouse.dll.
+SHA-256 d5e32e2216e46fc11b987035e93cd5571cdfadd478d2cecf1afca3dac8d54eae
+
+It passes the same static PE checks. Its import/export transaction engine was
+validated in WRSR 1.1.1.9 with TesmioLoader API 4 before release packaging.

@@ -1,0 +1,10 @@
+*.exe
+*.dll
+*.obj
+*.pdb
+*.zip
+*.7z
+build/
+out/
+__pycache__/
+*.pyc

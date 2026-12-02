@@ -1,0 +1,10 @@
+$SUBMATERIAL _oil_refinery_01SG1
+$TEXTURE_NOMIP_MTL 0 temporary_railtrack_podval_wood.dds
+$TEXTURE 1 buildings/blankspecular.dds
+$TEXTURE 2 buildings/blankbump.dds
+
+$DIFFUSECOLOR 0.733333 0.733333 0.733333 1
+$SPECULARCOLOR 0.500000 0.500000 0.500000 1.000000
+$DIFFUSECOLOR 0.733333 0.733333 0.733333 1
+
+$END

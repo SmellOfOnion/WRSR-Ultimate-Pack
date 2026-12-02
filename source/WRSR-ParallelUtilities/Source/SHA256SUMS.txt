@@ -1,0 +1,2 @@
+6001381a240202be139747d1247dffbb93d5138e0dac9e7a19012ab058a59435  ModFiles/plugins/ParallelUtilities.dll
+252b1fbc9627a358c6b36a31b65ff8fc3ac34a0393607fbd38f3302fcfee5437  Source/baseline/ParallelUtilities-functional-core.dll
